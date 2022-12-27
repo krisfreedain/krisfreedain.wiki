@@ -1,8 +1,6 @@
 Welcome to the krisfreedain wiki!
 
-# Header 1
 
-Information
 
 ## Header 2
 
