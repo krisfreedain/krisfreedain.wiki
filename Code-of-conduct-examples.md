@@ -8,3 +8,4 @@ Below is a list of example CoC that I've found well written:
 * [Django Project](https://www.djangoproject.com/conduct/)
 * [DonutJS](https://donutjs.club/conduct/) [& GitHub repo](https://github.com/donutjs/donutjs.club/tree/production/conduct)
 * [Fedora Project](https://docs.fedoraproject.org/en-US/project/code-of-conduct/)
+* [TODO Group](https://todogroup.org/about/code-of-conduct/)
