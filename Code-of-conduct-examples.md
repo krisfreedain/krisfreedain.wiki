@@ -1,0 +1,10 @@
+A Code of Conduct is vital for a well functioning community. It allows everyone to understand expectations on how they, how others will conduct themselves. It also allows community managers and moderators a framework to enforce when there are slip-ups in a community. 
+
+Below is a list of example CoC that I've found well written:
+
+* [OpenSearch Project](https://opensearch.org/codeofconduct.html)
+* [Geek Feminism Wiki - Conference anti-harassment/Policy](https://geekfeminism.fandom.com/wiki/Conference_anti-harassment/Policy)
+* [Speak Up! Community Code of Conduct - now archived](http://web.archive.org/web/20141109123859/http://speakup.io/coc.html)
+* [Django Project](https://www.djangoproject.com/conduct/)
+* [DonutJS](https://donutjs.club/conduct/) [& GitHub repo](https://github.com/donutjs/donutjs.club/tree/production/conduct)
+* [Fedora Project](https://docs.fedoraproject.org/en-US/project/code-of-conduct/)
