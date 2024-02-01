@@ -1,3 +1,9 @@
+# Community Resources
+
+Links, resources, and other information I find helpful for community management
+
+## Code of conduct examples
+
 A Code of Conduct is vital for a well functioning community. It allows everyone to understand expectations on how they, how others will conduct themselves. It also allows community managers and moderators a framework to enforce when there are slip-ups in a community. 
 
 Below is a list of example CoC that I've found well written:
