@@ -1,4 +1,4 @@
-# Community Resources
+# Resources
 
 Links, resources, and other information I find helpful for community management
 
