@@ -1,4 +1,4 @@
-Highlights and interesting things to see in cities I've visited.
+Highlights and interesting things to see in cities I've visited. I plan to continue to build this out so check back. 
 
 # Berlin
 ## Hotels
