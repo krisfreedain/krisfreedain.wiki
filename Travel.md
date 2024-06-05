@@ -1,0 +1,37 @@
+Highlights and interesting things to see in cities I've visited.
+
+# Berlin
+## Hotels
+
+* Capri by Fraser - (really nice - walking distance to Museum Island) https://www.frasershospitality.com/en/germany/berlin/capri-by-fraser-berlin/ 
+* Hampton By Hilton Berlin City East Side Gallery (across the street from East Side Gallery) https://www.hilton.com/en/hotels/bermuhx-hampton-berlin-city-east-side-gallery/ 
+
+## History
+
+* Brandenburg Gate - https://www.visitberlin.de/en/brandenburg-gate 
+* Checkpoint Charlie 
+* Berlin Wall (you’ll see bits of it here and there)
+* East Side Gallery https://www.visitberlin.de/en/east-side-gallery 
+* Marx and Engels Forum https://www.atlasobscura.com/places/marx-and-engels-forum 
+* Humboldthain Flak Tower https://www.atlasobscura.com/places/humboldthain-flak-tower
+* Memorial to the Murdered Jews of Europe https://www.atlasobscura.com/places/memorial-to-the-murdered-jews-of-europe
+* Memorial to Homosexuals Persecuted Under Nazism https://www.atlasobscura.com/places/memorial-to-homosexuals-persecuted-under-nazism
+* Stolpersteine Holocaust Memorials https://www.atlasobscura.com/places/stolpersteine-holocaust-memorials 
+* Museum Island (UNESCO World Heritage Site - soooo many world-class museums!!!) https://www.visitberlin.de/en/museum-island-in-berlin 
+
+## Interesting things to see
+
+* Haus Schwarzenberg (sometimes referred to as Dead Chicken Alley. Full of street art - I go every time I’m in the city - always something new to see) https://www.atlasobscura.com/places/haus-schwarzenberg-street-art-alley 
+* Tiergarten (beautiful) https://www.visitberlin.de/en/tiergarten 
+* Television Tower (haven’t gone up in it yet - one of these days) https://www.visitberlin.de/en/berlin-television-tower 
+* Berlin Art Market (if it’s happening while you’re there) https://kunstmarkt-berlin.com/home/
+* Hansa Studios https://www.atlasobscura.com/places/hansa-studios 
+* Buchstabenmuseum https://www.atlasobscura.com/places/buchstabenmuseum 
+
+## Food
+
+* Konditorei Buchwald: Bartningallee 29, 10557 Berlin, Germany (go get a slice of “tree cake” - seriously) https://www.atlasobscura.com/places/konditorei-buchwald 
+* Zum Schusterjungen: Danziger Str. 9, 10435 Berlin, Germany (very traditional German food. Amazing) Danziger Str. 9, 10435 Berlin, Germany
+* Bejte Ethiopia: Zietenstraße 8, 10783 Berlin, Germany (Ethiopian - first time - was a unique experience for me) 
+* Coffee shops around town (Germany has amazing coffee) 
+
