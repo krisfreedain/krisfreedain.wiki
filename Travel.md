@@ -38,6 +38,7 @@ Highlights and interesting things to see in cities I've visited. I plan to conti
 * Berlin Art Market (if it’s happening while you’re there) https://kunstmarkt-berlin.com/home/
 * Hansa Studios https://www.atlasobscura.com/places/hansa-studios 
 * Buchstabenmuseum https://www.atlasobscura.com/places/buchstabenmuseum 
+* Kant Kino - where on January 21, 1980 Joy Division played - Kantstraße 54, 10627 Berlin, Germany
 
 ## Tattoo
 
