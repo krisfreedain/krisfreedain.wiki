@@ -32,6 +32,7 @@ Highlights and interesting things to see in cities I've visited. I plan to conti
 ## Interesting things to see
 
 * Haus Schwarzenberg (sometimes referred to as Dead Chicken Alley. Full of street art - I go every time I’m in the city - always something new to see) https://www.atlasobscura.com/places/haus-schwarzenberg-street-art-alley 
+* David Bowie Wohnhaus Berlin - the apartment where he wrote his Berlin Trilogy and shared his life with his friend Iggy Pop - Hauptstraße 155, 10827 Berlin, Germany https://www.instagram.com/p/CtwB9XdOZrb/?img_index=1
 * Tiergarten (beautiful) https://www.visitberlin.de/en/tiergarten 
 * Television Tower (haven’t gone up in it yet - one of these days) https://www.visitberlin.de/en/berlin-television-tower 
 * Berlin Art Market (if it’s happening while you’re there) https://kunstmarkt-berlin.com/home/
