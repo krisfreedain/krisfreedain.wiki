@@ -18,6 +18,7 @@ Highlights and interesting things to see in cities I've visited. I plan to conti
 * Memorial to Homosexuals Persecuted Under Nazism https://www.atlasobscura.com/places/memorial-to-homosexuals-persecuted-under-nazism
 * Stolpersteine Holocaust Memorials https://www.atlasobscura.com/places/stolpersteine-holocaust-memorials 
 * Museum Island (UNESCO World Heritage Site - soooo many world-class museums!!!) https://www.visitberlin.de/en/museum-island-in-berlin 
+* Berlin Tempelhof Airport - super interesting tour https://en.wikipedia.org/wiki/Berlin_Tempelhof_Airport
 
 ## Interesting things to see
 
@@ -30,8 +31,9 @@ Highlights and interesting things to see in cities I've visited. I plan to conti
 
 ## Food
 
+* Coffee shops around town (Germany has amazing coffee) 
 * Konditorei Buchwald: Bartningallee 29, 10557 Berlin, Germany (go get a slice of “tree cake” - seriously) https://www.atlasobscura.com/places/konditorei-buchwald 
 * Zum Schusterjungen: Danziger Str. 9, 10435 Berlin, Germany (very traditional German food. Amazing) Danziger Str. 9, 10435 Berlin, Germany
 * Bejte Ethiopia: Zietenstraße 8, 10783 Berlin, Germany (Ethiopian - first time - was a unique experience for me) 
-* Coffee shops around town (Germany has amazing coffee) 
+* Love at First Bite: Kollwitzstrasse 42, Berlin, Germany 10405 - excellent breakfast/brunch https://www.instagram.com/loveatfirstbite_berlin/
 
