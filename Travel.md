@@ -37,3 +37,8 @@ Highlights and interesting things to see in cities I've visited. I plan to conti
 * Bejte Ethiopia: Zietenstraße 8, 10783 Berlin, Germany (Ethiopian - first time - was a unique experience for me) 
 * Love at First Bite: Kollwitzstrasse 42, Berlin, Germany 10405 - excellent breakfast/brunch https://www.instagram.com/loveatfirstbite_berlin/
 
+## Tattoo
+
+* Loxodrom Tattoo Berlin: Kastanienallee 23, Berlin, Germany 10435 - got my Einstürzende Neubauten tattoo here https://www.instagram.com/loxodrom_tattoo_berlin/
+* Useetattoo: Hedwig-Wachenheim-Straße 12, mercedes platz 2, Berlin, Germany 10243 - Dawn got her Depeche Mode tattoos here https://www.instagram.com/useetattooatelier/
+
