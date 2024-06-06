@@ -6,6 +6,14 @@ Highlights and interesting things to see in cities I've visited. I plan to conti
 * Capri by Fraser - (really nice - walking distance to Museum Island) https://www.frasershospitality.com/en/germany/berlin/capri-by-fraser-berlin/ 
 * Hampton By Hilton Berlin City East Side Gallery (across the street from East Side Gallery) https://www.hilton.com/en/hotels/bermuhx-hampton-berlin-city-east-side-gallery/ 
 
+## Food
+
+* Coffee shops around town (Germany has amazing coffee) 
+* Konditorei Buchwald: Bartningallee 29, 10557 Berlin, Germany (go get a slice of “tree cake” - seriously) https://www.atlasobscura.com/places/konditorei-buchwald 
+* Zum Schusterjungen: Danziger Str. 9, 10435 Berlin, Germany (very traditional German food. Amazing) Danziger Str. 9, 10435 Berlin, Germany
+* Bejte Ethiopia: Zietenstraße 8, 10783 Berlin, Germany (Ethiopian - first time - was a unique experience for me) 
+* Love at First Bite: Kollwitzstrasse 42, Berlin, Germany 10405 - excellent breakfast/brunch https://www.instagram.com/loveatfirstbite_berlin/
+
 ## History
 
 * Brandenburg Gate - https://www.visitberlin.de/en/brandenburg-gate 
@@ -28,14 +36,6 @@ Highlights and interesting things to see in cities I've visited. I plan to conti
 * Berlin Art Market (if it’s happening while you’re there) https://kunstmarkt-berlin.com/home/
 * Hansa Studios https://www.atlasobscura.com/places/hansa-studios 
 * Buchstabenmuseum https://www.atlasobscura.com/places/buchstabenmuseum 
-
-## Food
-
-* Coffee shops around town (Germany has amazing coffee) 
-* Konditorei Buchwald: Bartningallee 29, 10557 Berlin, Germany (go get a slice of “tree cake” - seriously) https://www.atlasobscura.com/places/konditorei-buchwald 
-* Zum Schusterjungen: Danziger Str. 9, 10435 Berlin, Germany (very traditional German food. Amazing) Danziger Str. 9, 10435 Berlin, Germany
-* Bejte Ethiopia: Zietenstraße 8, 10783 Berlin, Germany (Ethiopian - first time - was a unique experience for me) 
-* Love at First Bite: Kollwitzstrasse 42, Berlin, Germany 10405 - excellent breakfast/brunch https://www.instagram.com/loveatfirstbite_berlin/
 
 ## Tattoo
 
