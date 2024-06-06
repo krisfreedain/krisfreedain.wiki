@@ -1,11 +1,6 @@
 Highlights and interesting things to see in cities I've visited. I plan to continue to build this out so check back. 
 
 # Berlin
-## Hotels
-
-* Capri by Fraser - (really nice - walking distance to Museum Island) https://www.frasershospitality.com/en/germany/berlin/capri-by-fraser-berlin/ 
-* Hampton By Hilton Berlin City East Side Gallery (across the street from East Side Gallery) https://www.hilton.com/en/hotels/bermuhx-hampton-berlin-city-east-side-gallery/ 
-
 ## Food
 
 * Coffee shops around town (Germany has amazing coffee) 
@@ -27,6 +22,12 @@ Highlights and interesting things to see in cities I've visited. I plan to conti
 * Stolpersteine Holocaust Memorials https://www.atlasobscura.com/places/stolpersteine-holocaust-memorials 
 * Museum Island (UNESCO World Heritage Site - soooo many world-class museums!!!) https://www.visitberlin.de/en/museum-island-in-berlin 
 * Berlin Tempelhof Airport - super interesting tour https://en.wikipedia.org/wiki/Berlin_Tempelhof_Airport
+
+## Hotels
+
+* Capri by Fraser - (really nice - walking distance to Museum Island) https://www.frasershospitality.com/en/germany/berlin/capri-by-fraser-berlin/ 
+* Hampton By Hilton Berlin City East Side Gallery (across the street from East Side Gallery) https://www.hilton.com/en/hotels/bermuhx-hampton-berlin-city-east-side-gallery/ 
+
 
 ## Interesting things to see
 
