@@ -8,6 +8,7 @@ Highlights and interesting things to see in cities I've visited. I plan to conti
 * Zum Schusterjungen: Danziger Str. 9, 10435 Berlin, Germany (very traditional German food. Amazing) Danziger Str. 9, 10435 Berlin, Germany
 * Bejte Ethiopia: Zietenstraße 8, 10783 Berlin, Germany (Ethiopian - first time - was a unique experience for me) 
 * Love at First Bite: Kollwitzstrasse 42, Berlin, Germany 10405 - excellent breakfast/brunch https://www.instagram.com/loveatfirstbite_berlin/
+* Azem Bistro [Rathausstraße 17, 10178 Berlin](https://maps.app.goo.gl/Sv24RGS4JehAzQoA8) - good doner plates
 
 ## History
 
