@@ -16,3 +16,8 @@ Below is a list of example CoC that I've found well written:
 * [DonutJS](https://donutjs.club/conduct/) [& GitHub repo](https://github.com/donutjs/donutjs.club/tree/production/conduct)
 * [Fedora Project](https://docs.fedoraproject.org/en-US/project/code-of-conduct/)
 * [TODO Group](https://todogroup.org/about/code-of-conduct/)
+
+## Useful links
+
+* [Launching and growing a community - Khoros](https://khoros.com/lp/launching-growing-community-content-package)
+* [Guide to creating community programs for every stage of the customer journey](https://khoros.com/blog/guide-community-programs)
