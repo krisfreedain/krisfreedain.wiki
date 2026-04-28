@@ -1,4 +1,5 @@
-Highlights and interesting things to see in cities I've visited. I plan to continue to build this out so check back. 
+Highlights and interesting things to see in cities I've visited. I plan to continue to build this out so check back.
+I find a lot of interesting things to see on Atlas Obscura and have created a number of [lists on my profile](https://www.atlasobscura.com/users/krisfreedain) I think everyone would enjoy. 
 
 # Berlin
 ## Food
