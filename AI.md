@@ -1,0 +1,1 @@
+Page for AI related notes
