@@ -5,3 +5,7 @@ Page for AI related notes
 ### Ramalama workshop
 
 [https://cybette.github.io/ramalama-workshop/](https://cybette.github.io/ramalama-workshop/)
+
+### llmfit - command to find what runs on your hardware
+
+[https://www.llmfit.org/](https://www.llmfit.org/)
