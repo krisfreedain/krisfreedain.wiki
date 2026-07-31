@@ -21,3 +21,4 @@ Below is a list of example CoC that I've found well written:
 
 * [Launching and growing a community - Khoros](https://khoros.com/lp/launching-growing-community-content-package)
 * [Guide to creating community programs for every stage of the customer journey](https://khoros.com/blog/guide-community-programs)
+* [CMX Spaces Model](https://www.cmxhub.com/blog/the-spaces-model)
