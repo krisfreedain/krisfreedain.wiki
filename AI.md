@@ -9,3 +9,7 @@ Page for AI related notes
 * llmfit - command to find what runs on your hardware [https://www.llmfit.org/](https://www.llmfit.org/)
 * notes - [https://gist.github.com/krisfreedain/22eee58fea0f885ad071658c99b13fab](https://gist.github.com/krisfreedain/22eee58fea0f885ad071658c99b13fab)
 * Podman, for Ramalama local install [https://podman.io/](https://podman.io/) | [Install docs](https://podman.io/docs/installation)
+
+## Notes/Links
+
+Goose (AAIF) https://goose-docs.ai/
