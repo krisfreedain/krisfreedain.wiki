@@ -14,3 +14,5 @@ Page for AI related notes
 
 * Goose (AAIF) https://goose-docs.ai/
 * [EU AI Act’s Transparency Rules: A Practical Guide to Article 50](https://artificialintelligenceact.eu/transparency-rules-article-50/)
+* [AI Slopageddon and the OSS Maintainers](https://redmonk.com/kholterhoff/2026/02/03/ai-slopageddon-and-the-oss-maintainers/)
+
