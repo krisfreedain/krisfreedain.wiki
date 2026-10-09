@@ -13,3 +13,4 @@ Page for AI related notes
 ## Notes/Links
 
 Goose (AAIF) https://goose-docs.ai/
+[EU AI Act’s Transparency Rules: A Practical Guide to Article 50](https://artificialintelligenceact.eu/transparency-rules-article-50/)
