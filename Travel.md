@@ -1,6 +1,29 @@
 Highlights and interesting things to see in cities I've visited. I plan to continue to build this out so check back.
 I find a lot of interesting things to see on Atlas Obscura and have created a number of [lists on my profile](https://www.atlasobscura.com/users/krisfreedain) I think everyone would enjoy. 
 
+# Amsterdam
+
+## **Museums & Historical Sites**
+
+* **Van Gogh Museum** *(Saw "Skull of a Skeleton with Burning Cigarette")*  
+* **Fo Guang Shan \- He Hua Temple** *(Buddhist temple in Chinatown)*  
+* **National Holocaust Names Memorial** *(Nationaal Holocaust Namenmonument)*  
+* **The House with The Blood Stains** *(Het Huis met de Bloedvlekken)*  
+* **Normaal Amsterdams Peil** *(Amsterdam Ordnance Datum / NAP)*  
+* **Oudemanhuispoort** *(Historical passage & book market)*  
+* **Torture Museum Amsterdam**
+
+## **Entertainment & Landmarks**
+
+* **Theater Tuschinski** *(Pathé Tuschinski cinema)*  
+* **Amsterdam Canals** *(Canal cruises)*  
+* **Beetle Sphere** *(Street art sculpture)*
+
+## **Food, Dining & Shops**
+
+* **Upstairs Pannenkoekenhuis** *(Pancake house)*  
+* **Goons & Queens Tattoo Amsterdam** *(Tattoo shop / Tattooed by @dylanhoogerwerf)*
+
 # Berlin
 ## Food
 
