@@ -86,3 +86,40 @@ I find a lot of interesting things to see on Atlas Obscura and have created a nu
 
 ## **Tattoo Studio**  
   * **Plague Brno Tattoo** (@plaguebrnotattoo — tattooed by @lsk\_tattoo with an ossuary-inspired piece)
+
+# **Brussels, Belgium**
+
+## **Landmarks & Monuments**  
+  * **The Atomium** *(Built in 1958 for the Brussels World's Fair)*  
+  * **Everard t'Serclaes Monument**  
+  * **Black Tower** *(Tour Noire — 13th-century fortification)*  
+  * **Jeanneke Pis** *(Fountain statue)*  
+  * **Den Spauwer** *(Zinneke Pis / "The Spewer" fountain)*  
+  * **‘Don Quixote and Sancho Panza’ Statue**  
+
+## **Museums, Churches & Architecture**  
+  * **Comics Art Museum** *(Belgian Comic Strip Center)*  
+  * **St. Nicholas Church** *(Église Saint-Nicolas — featuring the 1695 cannonball lodged in the wall)*  
+  * **Laeken Cemetery and Crypt**  
+  * **Saint-Géry Residence** *(Modernist building designed by Paul-Amaury Michel)*  
+
+## **Cafes, Events & Tattoo Studios**  
+  * **Caffe de la Presse \- Central**  
+  * **Tattoo Studio Because** (@tattoostudiobecause — tattooed by @jujustings)  
+
+# **Montreal, Canada**
+
+## **Museums, Cemeteries & Landmarks**  
+  * **Pointe-à-Callière / Museum of Archaeology** *(Museo of archeology)*  
+  * **Mount Royal Cemetery** *(Cimetière Mont-Royal)*  
+  * **Leonard Cohen Mural / Memorial** *(Visited Mr. Leonard Cohen)*  
+
+## **Dining & Cafes**  
+  * **Reuben's Deli and Steakhouse**  
+  * **St-Viateur Bagel & Café Mont-Royal**  
+  * **Olive et Gourmando**  
+
+## **Events & Entertainment**  
+  * **Fantasia International Film Festival** *(Watched the screening of 'Break Free' and met Akito Fujii)*  
+  * **MTELUS** *(Special invite from David to see Social Distortion at the soundboard)*
+
