@@ -1,7 +1,7 @@
 Highlights and interesting things to see in cities I've visited. I plan to continue to build this out so check back.
 I find a lot of interesting things to see on Atlas Obscura and have created a number of [lists on my profile](https://www.atlasobscura.com/users/krisfreedain) I think everyone would enjoy. 
 
-# Amsterdam
+# Amsterdam, Netherlands
 
 ## **Museums & Historical Sites**
 
@@ -24,7 +24,7 @@ I find a lot of interesting things to see on Atlas Obscura and have created a nu
 * **Upstairs Pannenkoekenhuis** *(Pancake house)*  
 * **Goons & Queens Tattoo Amsterdam** *(Tattoo shop / Tattooed by @dylanhoogerwerf)*
 
-# Berlin
+# Berlin, Germany
 ## Food
 
 * Coffee shops around town (Germany has amazing coffee) 
@@ -70,3 +70,19 @@ I find a lot of interesting things to see on Atlas Obscura and have created a nu
 * Loxodrom Tattoo Berlin: Kastanienallee 23, Berlin, Germany 10435 - got my Einstürzende Neubauten tattoo here https://www.instagram.com/loxodrom_tattoo_berlin/
 * Useetattoo: Hedwig-Wachenheim-Straße 12, mercedes platz 2, Berlin, Germany 10243 - Dawn got her Depeche Mode tattoos here https://www.instagram.com/useetattooatelier/
 
+# Brno, Czechia
+
+## **Historic Sites, Crypts & Architecture**  
+  * **Ossuary at the Church of St. James** *(Kostnice u sv. Jakuba — second-largest ossuary in Europe)*  
+  * **Capuchin Crypt** *(Kapucínská hrobka)*  
+  * **Hotel Avion Brno** *(Restored functionalist Bauhaus hotel)*  
+  * **House of the Stone Maiden** *(Dům U Kamenné panny)*  
+
+## **Monuments & Landmarks**  
+  * **Brno Astronomical Clock** *(Brněnský orloj — located in Náměstí Svobody / Freedom Square, where you also caught the Jamaron concert)*  
+  * **Brno Dragon** *(Brněnský drak — hanging crocodile at the Old Town Hall)*  
+  * **Equestrian Statue of Margrave Jobst of Luxembourg** *(Socha Jošta Lucemburského on Moravian Square)*  
+  * **Mozart Statue** *(Outside Reduta Theatre, where Mozart performed at age 11\)*  
+
+## **Tattoo Studio**  
+  * **Plague Brno Tattoo** (@plaguebrnotattoo — tattooed by @lsk\_tattoo with an ossuary-inspired piece)
