@@ -79,7 +79,7 @@ I find a lot of interesting things to see on Atlas Obscura and have created a nu
   * **House of the Stone Maiden** *(Dům U Kamenné panny)*  
 
 ## **Monuments & Landmarks**  
-  * **Brno Astronomical Clock** *(Brněnský orloj — located in Náměstí Svobody / Freedom Square, where you also caught the Jamaron concert)*  
+  * **Brno Astronomical Clock** *(Brněnský orloj — located in Náměstí Svobody / Freedom Square, where I also caught the Jamaron concert)*  
   * **Brno Dragon** *(Brněnský drak — hanging crocodile at the Old Town Hall)*  
   * **Equestrian Statue of Margrave Jobst of Luxembourg** *(Socha Jošta Lucemburského on Moravian Square)*  
   * **Mozart Statue** *(Outside Reduta Theatre, where Mozart performed at age 11\)*  
