@@ -16,6 +16,7 @@ Below is a list of example CoC that I've found well written:
 * [DonutJS](https://donutjs.club/conduct/) [& GitHub repo](https://github.com/donutjs/donutjs.club/tree/production/conduct)
 * [Fedora Project](https://docs.fedoraproject.org/en-US/project/code-of-conduct/)
 * [TODO Group](https://todogroup.org/about/code-of-conduct/)
+* [Outreachy](https://github.com/outreachy/website/blob/master/CODE-OF-CONDUCT.md)
 
 ## Useful links
 
